@@ -1,0 +1,157 @@
+%-------------------------
+% Resume in Latex
+% Author : Sourabh Bajaj
+% Website: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex,colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,pdftitle={Hardik Awasthi - Resume},pdfauthor={Hardik Awasthi}]{hyperref}
+\usepackage{fancyhdr}
+\definecolor{linkblue}{rgb}{0.00,0.36,0.38} % dark teal for links
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\setlength{\footskip}{4.08003pt} % FIXES THE FOOTSKIP WARNING
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeAchievement}[2]{
+  \item\small{
+    \textbf{#1}{ #2 \vspace{-2pt}}
+  }
+}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{{\Large Hardik Awasthi}} & \href{mailto:hardikawasthi1@gmail.com}{hardikawasthi1@gmail.com}\\
+  \href{https://www.linkedin.com/in/enghardik/}{linkedin.com/in/enghardik} \textbar{} Bengaluru, India & +91 78606 96790 \\
+\end{tabular*}
+
+\vspace{4pt}
+{\small Backend engineer, 5+ years. Built a real-time data pipeline at Rubrik that runs across thousands of customer database clusters; now a founding engineer at an AI-native startup, shipping AI agents and data integrations.}
+
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://scifin.ai}{SciFin}}{Bengaluru, India}
+      {Founding Engineer}{May 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built the \textbf{AI agent} and meeting search API that let sales reps ask the company's AI assistant about any meeting by deal, contact, participant or date; \textbf{one of its most-used capabilities} in early rollout.}
+        \resumeItem{Designed a \textbf{provider-agnostic ingestion framework} for call-recording platforms, making each new provider a plug-in; built \textbf{Gong}, \textbf{Fathom} and \textbf{Outreach} on it, feeding transcripts into AI deal scoring.}
+        \resumeItem{Led the \textbf{3-engineer team} behind the framework and all three integrations as \textbf{tech lead}; mentored its two new-graduate engineers, who then went on to \textbf{own separate tracks independently}.}
+        \resumeItem{Closed a \textbf{data-compliance gap} by designing a reusable garbage-collection framework that safely deletes stale and offboarded-customer data (dry-run preview, recovery window); \textbf{5+ use cases} onboarded.}
+        \resumeItem{Cut \textbf{meeting-recording cost}, a top variable cost, by keeping bots out of internal meetings and sending \textbf{one bot} per meeting, fanning its transcript out to each CRM account.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Rubrik}{Bengaluru, India}
+      {Software Engineer II (joined as intern)}{Feb 2021 -- Mar 2026}
+      \resumeItemListStart
+        \resumeItem{Delivered \textbf{sub-10-second} metadata sync from \textbf{thousands of customer database clusters} to the cloud by building the company's \textbf{change-data-capture (CDC) pipeline}, the backbone of its SaaS-first shift; took it from intern prototype to production.}
+        \resumeItem{Gave customers \textbf{near-real-time visibility into cluster health} by designing a generic periodic-sync framework for data the streaming pipeline could not carry.}
+        \resumeItem{Fixed recurring cluster failures in an Azure region by leading a \textbf{4-week root-cause investigation}; traced disk stalls with kernel I/O tracing (blktrace) to an \textbf{Azure host-caching flaw} and drove the fix with Azure.}
+        \resumeItem{Built a \textbf{chaos-testing framework} (\textbf{patent filed}) that validates the pipeline's resilience by injecting random network and disk failures (TCP proxies, system-call interception) from reproducible fault profiles.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Adobe}{Remote}
+      {Software Engineer Intern}{May 2020 -- Jul 2020}
+      \resumeItemListStart
+        \resumeItem{Built a C++ service with \textbf{database sharding} and a thread-safe connection pool; load-tested at \textbf{2,000+ users}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%--------TECHNICAL SKILLS------------
+\section{Technical Skills}
+ {\small\begin{itemize}[leftmargin=*, itemsep=0pt, parsep=0pt, topsep=2pt]
+   \item{\textbf{AI Engineering:} Spec-Driven Development with AI Coding Agents, Building AI Agents \& MCP APIs}
+   \item{\textbf{System Design \& Distributed Systems:} API \& RPC Design, Data Pipelines, Change Data Capture, Kafka, CockroachDB, Chaos Engineering, Observability, Production Debugging}
+   \item{\textbf{Languages:} Go}
+ \end{itemize}}
+
+
+%-----------ACHIEVEMENTS-----------------
+\section{Achievements}
+ {\small\begin{itemize}[leftmargin=*, itemsep=0pt, parsep=0pt, topsep=2pt]
+   \item{\textbf{Patent:} Co-inventor, US patent application \textit{``Fault Injection Framework for Change Data Capture (CDC) Publisher''}}
+   \item{\textbf{Recognition:} \textbf{Spot Awards} at Rubrik (delivery, deep-systems debugging); award for high-impact code reviews}
+   \item{\textbf{Competitive Programming:} \href{https://codeforces.com/profile/eng_hardik}{\textbf{Candidate Master}} (Codeforces); \href{https://www.hackerearth.com/challenges/competitive/data-structures-and-algorithms-coding-contest-september-2020/leaderboard/}{\textbf{Global Rank 6}} (HackerEarth DSA contest); \textbf{Winner}, IIIT Codes (national)}
+ \end{itemize}}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Information Technology}{Surat, India}
+      {B.Tech in Computer Science and Engineering; CGPA: 8.63/10}{Jul 2017 -- Jul 2021}
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}
